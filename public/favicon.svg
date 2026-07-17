@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#FF6B35"/>
+  <!-- Checkmark -->
+  <path d="M14 32 L26 46 L50 18" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Spark rays -->
+  <path d="M44 10 L45.5 15.5 L51 17 L45.5 18.5 L44 24 L42.5 18.5 L37 17 L42.5 15.5 Z" fill="#FFD166"/>
+</svg>

@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  /* Designer brand palette — v2: Deep Cosmic Purple + Vibrant Pink */
+  --color-deep-cosmic-purple: #6200EE;
+  --color-deep-cosmic-purple-50: #F3E8FF;
+  --color-deep-cosmic-purple-100: #E9D5FF;
+  --color-deep-cosmic-purple-200: #D8B4FE;
+  --color-deep-cosmic-purple-300: #C084FC;
+  --color-deep-cosmic-purple-400: #A855F7;
+  --color-deep-cosmic-purple-500: #7C3AED;
+  --color-deep-cosmic-purple-600: #6200EE;
+  --color-deep-cosmic-purple-700: #5200C8;
+  --color-deep-cosmic-purple-800: #3B0092;
+  --color-deep-teal: #004E64;
+  --color-sunburst-yellow: #FFD166;
+  --color-soft-cream: #FFF8F0;
+  --color-charcoal: #2D2D2D;
+  --color-emerald: #06D6A0;
+  --color-vibrant-pink: #FF6B9D;
+
+  /* Semantic aliases */
+  --color-primary: var(--color-deep-cosmic-purple);
+  --color-secondary: var(--color-deep-teal);
+  --color-accent: var(--color-sunburst-yellow);
+  --color-background: var(--color-soft-cream);
+  --color-text: var(--color-charcoal);
+  --color-success: var(--color-emerald);
+  --color-social: var(--color-vibrant-pink);
+
+  --font-heading: "Poppins", "Inter", "system-ui", sans-serif;
+  --font-body: "Inter", "system-ui", "-apple-system", "Segoe UI", sans-serif;
+  --font-sans: "Inter", "system-ui", "-apple-system", "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    @apply bg-soft-cream text-charcoal antialiased;
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-soft-cream;
+}
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-charcoal/20;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-charcoal/30;
+}
